@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "49116223501",
+    "project_id": "gen-lang-client-0850574664",
+    "storage_bucket": "gen-lang-client-0850574664.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49116223501:android:a6a7cf9ee2e1dc6b7c5d44",
+        "android_client_info": {
+          "package_name": "com.word.riddle.brain.game"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "49116223501-t3563dm92v36jrcov4gesjt6dfrjg3n8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.word.riddle.brain.game",
+            "certificate_hash": "858f522708c46673545193434b6e05709f5c2f33"
+          }
+        },
+        {
+          "client_id": "49116223501-9jnlnbsfvkrecl0ous44t4nrptvtec7t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0mPvg49Zxf1dc47goB_lVH8HIlaivPx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "49116223501-9jnlnbsfvkrecl0ous44t4nrptvtec7t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

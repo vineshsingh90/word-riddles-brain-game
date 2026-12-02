@@ -1,0 +1,6 @@
+{
+  "name": "Word Riddles",
+  "description": "A tricky word riddles, brain teasers, and lateral thinking puzzle quiz game with hints, daily challenges, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

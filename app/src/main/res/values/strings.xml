@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Word Riddles</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_stats">Brain IQ</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+    <string name="daily_challenge">Daily Challenge</string>
+    <string name="hint_reveal">Letter (15)</string>
+    <string name="hint_clue">Clue (25)</string>
+    <string name="hint_solve">Solve (50)</string>
+    <string name="splash_title_riddles">RIDDLES</string>
+    <string name="splash_tagline">Decode • Think • Conquer</string>
+    <string name="home_banner_ad_placeholder">Word Riddle Puzzle</string>
+</resources>

@@ -1,0 +1,62 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Eye-Safe Brand Palette — Low-Glare Warm Paper Light & Calm Midnight Slate Dark
+val IndigoDeep = Color(0xFF1F1B3B)
+val IndigoSurface = Color(0xFF2B2452)
+val IndigoElevated = Color(0xFF3A316E)
+val IndigoSoft = Color(0xFF433885)
+val SplashIndigoDeep = Color(0xFF1D1546)
+val SplashIndigoIcon = Color(0xFF241759)
+
+val AmberGold = Color(0xFFE5A93B)
+val AmberGoldDark = Color(0xFFC48814)
+val AmberLightContainer = Color(0xFFFBF0D4)
+val AmberInkLight = Color(0xFF5C3D04)
+val AmberDarkContainer = Color(0xFF392F1D)
+val AmberInkDark = Color(0xFFF5DFAD)
+
+val CoralSpark = Color(0xFFDC4C52)
+val CoralSoft = Color(0xFFFCE5E6)
+val CoralInkLight = Color(0xFF8A1E24)
+val CoralDarkAccent = Color(0xFFEC7A7E)
+val CoralDarkContainer = Color(0xFF422126)
+val CoralInkDark = Color(0xFFF9CCD0)
+
+val MintSuccess = Color(0xFF139A6C)
+val MintContainer = Color(0xFFD9F3E7)
+val MintInkLight = Color(0xFF0D523A)
+val MintDarkAccent = Color(0xFF4AC497)
+val MintDarkContainer = Color(0xFF1B3B31)
+val MintInkDark = Color(0xFFBFEAD7)
+
+val SkyCyan = Color(0xFF1689C5)
+val SkyContainer = Color(0xFFDFEEF9)
+val SkyInkLight = Color(0xFF0D4A6B)
+val SkyDarkAccent = Color(0xFF5CB3E8)
+val SkyDarkContainer = Color(0xFF1C3447)
+val SkyInkDark = Color(0xFFC4E3F7)
+
+// Light Theme (Warm Alabaster Paper — avoids harsh pure white glare & stark black ink)
+val CreamBackground = Color(0xFFF5F2EA)
+val CardWhite = Color(0xFFFCFBF7)
+val SoftLavender = Color(0xFFEAE6F3)
+val InkPrimary = Color(0xFF1E1A33)
+val InkMuted = Color(0xFF575170)
+val LightOutline = Color(0xFFD6D0E2)
+val HeroLightStart = Color(0xFFFBF9F3)
+val HeroLightMid = Color(0xFFF0ECF9)
+val HeroLightEnd = Color(0xFFE4DDF4)
+
+// Dark Theme (Calm Midnight Slate — avoids harsh OLED pure black smearing & bright white halation)
+val DarkBackground = Color(0xFF131624)
+val DarkSurface = Color(0xFF1D2136)
+val DarkSurfaceVariant = Color(0xFF282D47)
+val DarkTextPrimary = Color(0xFFECEAE4)
+val DarkTextMuted = Color(0xFFB0ADC2)
+val DarkOutline = Color(0xFF3C4263)
+val DarkPrimaryPeriwinkle = Color(0xFF9CA8F8)
+val HeroDarkStart = Color(0xFF1D223D)
+val HeroDarkMid = Color(0xFF242B4D)
+val HeroDarkEnd = Color(0xFF2D3661)

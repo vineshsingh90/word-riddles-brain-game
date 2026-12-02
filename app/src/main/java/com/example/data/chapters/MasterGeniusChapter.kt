@@ -1,0 +1,726 @@
+package com.example.data.chapters
+
+import com.example.model.ChapterId
+import com.example.model.Difficulty
+import com.example.model.InteractiveMechanic
+import com.example.model.InteractiveOption
+import com.example.model.PuzzleType
+import com.example.model.RiddleLevel
+
+object MasterGeniusChapter {
+    val levels: List<RiddleLevel> = listOf(
+        // ==========================================
+        // CHAPTER 5: MASTER LATERAL THINKING (801 - 900)
+        // ==========================================
+        RiddleLevel(
+            id = "lvl_39",
+            number = 801,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "The Silent Craft",
+            prompt = "The person who makes it doesn't want it. The person who buys it doesn't use it. The person who uses it never sees it.",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.GENIUS,
+            answer = "COFFIN",
+            decoyLetters = "WDSTAL",
+            clue = "Think of a solemn wooden box.",
+            explanation = "A carpenter builds a coffin, a relative buys it, and the departed inside never sees it.",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_40",
+            number = 802,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Fishing Paradox",
+            prompt = "Two fathers and two sons go fishing all afternoon. Every single person catches 1 fish, yet only 3 fish are in the bucket. How?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "There were only 3 people",
+            options = listOf(
+                "One fish jumped out",
+                "One of them lied",
+                "There were only 3 people",
+                "They shared one rod"
+            ),
+            clue = "Can one person be both a father AND a son?",
+            explanation = "A grandfather, his son (who is both a son and a father), and his grandson—3 people total!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_41",
+            number = 803,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Sudden Bankruptcy",
+            prompt = "A man pushes his car up to a hotel, looks at the owner, and immediately shouts, 'I'm bankrupt!' Why?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "He's playing Monopoly",
+            options = listOf(
+                "His engine exploded",
+                "He's playing Monopoly",
+                "He lost his wallet",
+                "It's a toll road"
+            ),
+            clue = "Think of a classic board game piece shaped like a car.",
+            explanation = "In Monopoly, landing the car token on a rival's hotel means paying huge rent—and going bankrupt!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_42",
+            number = 804,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Tallest Before Discovery",
+            prompt = "Before Mount Everest was officially discovered in 1856, what was the tallest mountain on Earth?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "Mount Everest",
+            options = listOf("K2", "Kilimanjaro", "Mount Everest", "Mount Olympus"),
+            clue = "Mountains don't grow overnight just because humans measure them.",
+            explanation = "Mount Everest was still the tallest mountain on Earth even before explorers measured it!",
+            rewardCoins = 25,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_43",
+            number = 805,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Broken Glass Mystery",
+            prompt = "Romeo and Juliet lie motionless on the living room floor surrounded by shattered glass and spilled water. What happened?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "They are goldfish",
+            options = listOf(
+                "A burglary went wrong",
+                "They slipped on ice",
+                "They are goldfish",
+                "A heavy storm broke the window"
+            ),
+            clue = "Why would water and glass together be fatal?",
+            explanation = "Romeo and Juliet were pet goldfish whose glass bowl got knocked off the table!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_44",
+            number = 806,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Reverse Stroop Test",
+            prompt = "Do NOT tap the word GREEN! Tap the tile whose INK COLOR is actually GREEN!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "Purple text painted in Green",
+            interactiveMechanic = InteractiveMechanic.STROOP_COLOR,
+            interactiveOptions = listOf(
+                InteractiveOption("opt_g", "GREEN", visualTintHex = 0xFFEF4444, isCorrectTarget = false),
+                InteractiveOption("opt_b", "BLUE", visualTintHex = 0xFFF59E0B, isCorrectTarget = false),
+                InteractiveOption("opt_p", "PURPLE", visualTintHex = 0xFF10B981, isCorrectTarget = true),
+                InteractiveOption("opt_r", "RED", visualTintHex = 0xFF3B82F6, isCorrectTarget = false)
+            ),
+            clue = "Ignore what the letters spell—find the green-colored tile text!",
+            explanation = "The word 'PURPLE' is printed in emerald green ink. Reversing the Stroop rule catches automatic readers!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_45",
+            number = 807,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "The Odd Concept",
+            prompt = "Four of these share a secret word rule—only ONE does not belong. Tap the odd one out!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "PLANET",
+            interactiveMechanic = InteractiveMechanic.ODD_ONE_OUT,
+            interactiveOptions = listOf(
+                InteractiveOption("pal1", "LEVEL", isCorrectTarget = false),
+                InteractiveOption("pal2", "RADAR", isCorrectTarget = false),
+                InteractiveOption("pal3", "KAYAK", isCorrectTarget = false),
+                InteractiveOption("pal4", "PLANET", isCorrectTarget = true)
+            ),
+            clue = "Try reading each word backwards!",
+            explanation = "LEVEL, RADAR, and KAYAK are palindromes (same forwards and backwards). PLANET backwards is TENALP!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_46",
+            number = 808,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Time Traveler's Vault",
+            prompt = "What can travel backward across decades in a single second, hold entire worlds inside, yet weigh nothing at all?",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.GENIUS,
+            answer = "MEMORY",
+            decoyLetters = "CLKTNS",
+            clue = "Close your eyes and think back to childhood.",
+            explanation = "Your memory carries you instantly through time and holds vivid scenes with zero physical weight.",
+            rewardCoins = 35,
+            iqGain = 10
+        ),
+        RiddleLevel(
+            id = "lvl_87",
+            number = 809,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Twins, Not Triplets",
+            prompt = "A mother gives birth to two babies on the same day, in the same hour, from the exact same parents—yet they are NOT twins. How?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "They are part of triplets",
+            options = listOf(
+                "One was born at sea",
+                "They are part of triplets",
+                "Leap year calendar rule",
+                "Different middle names"
+            ),
+            clue = "What if there was a third baby born right alongside them?",
+            explanation = "Two of three babies born together are two of a set of triplets (or quadruplets), not twins!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_88",
+            number = 810,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Silent Elevator",
+            prompt = "A man lives on the 12th floor. Every morning he rides the elevator down to the lobby. When returning, he takes it to the 7th floor and walks up—UNLESS it's raining. Why?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "He's too short to reach 12",
+            options = listOf(
+                "He wants daily exercise",
+                "The elevator skips floor 8",
+                "He's too short to reach 12",
+                "Rain slows the cables"
+            ),
+            clue = "Why does rain give him a stick-like tool in his hand?",
+            explanation = "He is too short to reach the 12 button—unless he's carrying his umbrella on a rainy day to press it!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_89",
+            number = 811,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Five-Game Chess Mystery",
+            prompt = "Two grandmasters play 5 full games of chess. Every game ends in a win (zero draws), yet BOTH players win 3 games each. How?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "They played different opponents",
+            options = listOf(
+                "They played different opponents",
+                "One forfeited twice",
+                "It was a blindfold match",
+                "A pawn promotion rule"
+            ),
+            clue = "Did the puzzle say they played ALL 5 games against EACH OTHER?",
+            explanation = "Each grandmaster played 5 games—just not against each other!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_90",
+            number = 812,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "All-Black Midnight",
+            prompt = "A man dressed completely in black drives a car with broken headlights down an unlit street with zero streetlights, yet avoids hitting a black dog in the road. How?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "It was broad daylight",
+            options = listOf(
+                "He wore night-vision goggles",
+                "The dog barked first",
+                "It was broad daylight",
+                "Moonlight lit the road"
+            ),
+            clue = "Did the story ever say it was nighttime?",
+            explanation = "Everything was black, and the streetlights were off—because it was the middle of a sunny day!",
+            rewardCoins = 25,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_91",
+            number = 813,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Vowel-Free Secret",
+            prompt = "Only ONE of these English words contains NO standard vowels (A, E, I, O, U). Tap it!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "RHYTHM",
+            interactiveMechanic = InteractiveMechanic.ODD_ONE_OUT,
+            interactiveOptions = listOf(
+                InteractiveOption("vw1", "SPHINX", isCorrectTarget = false),
+                InteractiveOption("vw2", "RHYTHM", isCorrectTarget = true),
+                InteractiveOption("vw3", "CRYPTIC", isCorrectTarget = false),
+                InteractiveOption("vw4", "SYMPHONY", isCorrectTarget = false)
+            ),
+            clue = "Check each word for A, E, I, O, or U.",
+            explanation = "SPHINX has I, CRYPTIC has I, SYMPHONY has O—only RHYTHM uses Y instead of A/E/I/O/U!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_92",
+            number = 814,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "The One-Way Street",
+            prompt = "A delivery driver walks the wrong way down a strict one-way street right past a police officer, yet isn't stopped. Why?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "He was walking, not driving",
+            options = listOf(
+                "He flashed a badge",
+                "He was walking, not driving",
+                "It was after midnight",
+                "The officer was off duty"
+            ),
+            clue = "Look closely at the verb in the first sentence!",
+            explanation = "One-way traffic laws apply to vehicles—not pedestrians walking on the sidewalk!",
+            rewardCoins = 25,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_93",
+            number = 815,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Keyboard Sequence",
+            prompt = "Tap these data sizes in order from SMALLEST to LARGEST!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.TRICKY,
+            answer = "BIT -> BYTE -> KILOBYTE -> MEGABYTE -> TERABYTE",
+            interactiveMechanic = InteractiveMechanic.TAP_SEQUENCE,
+            interactiveOptions = listOf(
+                InteractiveOption("ds3", "KILOBYTE", sortRank = 3),
+                InteractiveOption("ds5", "TERABYTE", sortRank = 5),
+                InteractiveOption("ds1", "BIT", fontSizeScale = 1.25f, sortRank = 1),
+                InteractiveOption("ds4", "MEGABYTE", sortRank = 4),
+                InteractiveOption("ds2", "BYTE", sortRank = 2)
+            ),
+            clue = "1 byte equals 8 bits, and Tera is larger than Mega.",
+            explanation = "Bit < Byte (8 bits) < Kilobyte < Megabyte < Terabyte!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_94",
+            number = 816,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Impossible Alibi",
+            prompt = "A detective visits a cabin where a famous painting vanished. Three suspects say: Chef: 'I was baking bread.' Gardener: 'I was watering roses.' Butler: 'I was checking tomorrow's newspaper.' Who lied?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "The Butler",
+            options = listOf("The Chef", "The Gardener", "The Butler", "None of them"),
+            clue = "How could anyone read a paper that hasn't been printed yet?",
+            explanation = "You can't read 'tomorrow's newspaper' today—the Butler's alibi is impossible!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_95",
+            number = 817,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Three-Word Illusion",
+            prompt = "Do NOT press the red decoy! Tap the true statement hidden among the tiles!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "2 + 2 x 2 = 6",
+            interactiveMechanic = InteractiveMechanic.HIDDEN_WORD_TAP,
+            interactiveOptions = listOf(
+                InteractiveOption("math_1", "2 + 2 x 2 = 8", visualTintHex = 0xFFEF4444, isCorrectTarget = false),
+                InteractiveOption("math_2", "TAP FOR JACKPOT!", visualTintHex = 0xFFEF4444, isCorrectTarget = false),
+                InteractiveOption("math_3", "2 + 2 x 2 = 6", visualTintHex = 0xFF3B82F6, isCorrectTarget = true),
+                InteractiveOption("math_4", "0 / 0 = 1", isCorrectTarget = false)
+            ),
+            clue = "Remember order of operations: multiply BEFORE adding!",
+            explanation = "Multiplication comes first: 2 x 2 = 4, plus 2 = 6!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_96",
+            number = 818,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "The Final Horizon",
+            prompt = "The more you look for me, the faster I retreat. Travelers chase me across oceans, yet nobody has ever touched me. What am I?",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.GENIUS,
+            answer = "HORIZON",
+            decoyLetters = "SKYWV",
+            clue = "Look where the sea seems to meet the sky.",
+            explanation = "No matter how far you sail toward the horizon, it always stays just out of reach!",
+            rewardCoins = 40,
+            iqGain = 10
+        ),
+        // --- 20 NEW LEVELS FOR CHAPTER 5 (577 - 596) ---
+        RiddleLevel(
+            id = "lvl_177",
+            number = 819,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Two Doors, Two Guards",
+            prompt = "You face two guards at two doors: one door leads to freedom, one to a maze. One guard always lies, one always tells the truth. You can ask ONE guard ONE yes/no question. What works?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "'Which door would the other guard say leads to freedom?'",
+            options = listOf(
+                "'Which door leads to freedom?'",
+                "'Are you the truthful guard?'",
+                "'Which door would the other guard say leads to freedom?'",
+                "'Is this the maze door?'"
+            ),
+            clue = "Chain both guards together so truth + lie ALWAYS gives you the opposite door!",
+            explanation = "Both guards will point to the WRONG maze door—so simply walk through the OTHER door!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_178",
+            number = 820,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Coffee Without Grounds",
+            prompt = "A waiter accidentally drops a silver ring straight into a customer's full cup of black coffee, yet pulls it back out completely dry. How?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "The cup held dry coffee beans",
+            options = listOf(
+                "The ring was waterproof",
+                "It was iced coffee",
+                "The cup held dry coffee beans",
+                "He used a magnet"
+            ),
+            clue = "Does 'coffee' always have to mean brewed liquid?",
+            explanation = "The cup was filled with dry roasted coffee beans or instant coffee powder—not liquid!",
+            rewardCoins = 25,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_179",
+            number = 821,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Unseen Conductor",
+            prompt = "I am invisible, weigh almost nothing, slip through keyholes, and can topple mighty oak trees when I hurry. What am I?",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "WIND",
+            decoyLetters = "STORMKP",
+            clue = "You feel it cool against your cheeks on a gusty hill.",
+            explanation = "The wind is unseen air in motion—gentle as a breeze or strong enough to bend oaks!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_180",
+            number = 822,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Snowy Footprint Trap",
+            prompt = "Detective Mia arrives at a snowy lodge after a theft on Sunday morning. Suspects say: Baker: 'I stayed indoors kneading.' Mailman: 'I delivered letters as usual.' Chef: 'I peeled potatoes.' Who is lying?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "The Mailman — no mail on Sunday!",
+            options = listOf("The Baker", "The Mailman — no mail on Sunday!", "The Chef", "All three"),
+            clue = "Look closely at the day of the week!",
+            explanation = "Postal mail is not delivered on Sundays—the Mailman's story falls apart!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_181",
+            number = 823,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Ice Cube Poison",
+            prompt = "Two hikers order identical iced lemonades at a desert cafe. One drinks three glasses quickly and survives; the other sips one slowly and falls ill. Why?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "The poison was frozen in the ice",
+            options = listOf(
+                "Fast drinking diluted it",
+                "The poison was frozen in the ice",
+                "They had different lemons",
+                "The first hiker took medicine"
+            ),
+            clue = "What changed between drinking immediately vs waiting slowly?",
+            explanation = "The poison was trapped inside the ice cubes—drinking fast meant the ice hadn't melted yet!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_182",
+            number = 824,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Speed of Light Order",
+            prompt = "Tap these from SLOWEST speed to FASTEST speed!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.TRICKY,
+            answer = "SNAIL -> CHEETAH -> JET -> SOUND -> LIGHT",
+            interactiveMechanic = InteractiveMechanic.TAP_SEQUENCE,
+            interactiveOptions = listOf(
+                InteractiveOption("sp_4", "SOUND", sortRank = 4),
+                InteractiveOption("sp_2", "CHEETAH", sortRank = 2),
+                InteractiveOption("sp_5", "LIGHT", sortRank = 5),
+                InteractiveOption("sp_1", "SNAIL", sortRank = 1),
+                InteractiveOption("sp_3", "JET", sortRank = 3)
+            ),
+            clue = "Thunder comes after lightning because light beats sound!",
+            explanation = "Snail < Cheetah (~70 mph) < Commercial Jet (~575 mph) < Sound (~767 mph) < Light (~670M mph)!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_183",
+            number = 825,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "The Surgeon's Mirror",
+            prompt = "Three doctors look at a portrait on the wall. The first says 'That is my brother.' The portrait's subject is indeed a man—yet the subject has no brothers! Who spoke?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "The speaker is his sister",
+            options = listOf("They were adopted", "It's a cousin", "The speaker is his sister", "A lying doctor"),
+            clue = "Can a man have a sibling without having any brothers?",
+            explanation = "The speaker is a female doctor—his sister!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_184",
+            number = 826,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Unique Letters Only",
+            prompt = "Three of these words contain repeated letters. Tap the ONLY word with NO repeated letters!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "PLANET",
+            interactiveMechanic = InteractiveMechanic.ODD_ONE_OUT,
+            interactiveOptions = listOf(
+                InteractiveOption("iso1", "LETTER", isCorrectTarget = false),
+                InteractiveOption("iso2", "PUZZLE", isCorrectTarget = false),
+                InteractiveOption("iso3", "PLANET", isCorrectTarget = true),
+                InteractiveOption("iso4", "RIDDLE", isCorrectTarget = false)
+            ),
+            clue = "Scan each word for duplicate letters like TT, ZZ, or DD!",
+            explanation = "LETTER has E & T twice, PUZZLE has Z twice, RIDDLE has D twice—only PLANET has 6 unique letters!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_185",
+            number = 827,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Locked Room Window",
+            prompt = "A man is trapped in a windowless stone room with nothing inside except a mirror and a wooden table. How does he escape? (Classic lateral wordplay!)",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "Look in the mirror, see what you saw, cut table in two halves to make a whole!",
+            options = listOf(
+                "Break the mirror to dig out",
+                "Look in the mirror, see what you saw, cut table in two halves to make a whole!",
+                "Stand on the table and jump",
+                "Wait for someone outside"
+            ),
+            clue = "It's a pun on 'saw', 'halves', and 'whole' (hole)!",
+            explanation = "Look in the mirror to see what you SAW -> use the saw to cut the table in HALF -> two halves make a WHOLE -> climb out the hole!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_186",
+            number = 828,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Silent Witness",
+            prompt = "I record every footstep you leave in winter snow and every tire track in mud, yet I never speak a single word. What am I?",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "GROUND",
+            decoyLetters = "SNOWTRK",
+            clue = "Look right beneath your boots.",
+            explanation = "The ground holds every track and clue without saying a word!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_187",
+            number = 829,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Double-Stroop Trap",
+            prompt = "DO NOT tap YELLOW or PURPLE! Tap the tile whose INK COLOR is RED!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "BLUE painted in Red",
+            interactiveMechanic = InteractiveMechanic.STROOP_COLOR,
+            interactiveOptions = listOf(
+                InteractiveOption("ds_r", "RED", visualTintHex = 0xFF2563EB, isCorrectTarget = false),
+                InteractiveOption("ds_y", "YELLOW", visualTintHex = 0xFFEF4444, isCorrectTarget = false),
+                InteractiveOption("ds_b", "BLUE", visualTintHex = 0xFFEF4444, isCorrectTarget = true),
+                InteractiveOption("ds_p", "PURPLE", visualTintHex = 0xFF10B981, isCorrectTarget = false)
+            ),
+            clue = "Note TWO rules: ink must be RED, and word must NOT be YELLOW or PURPLE!",
+            explanation = "YELLOW is painted red too, so you had to exclude YELLOW and choose BLUE in red ink!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_188",
+            number = 830,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Ship Ladder Tide",
+            prompt = "A rope ladder hangs over the side of a harbor boat. Each rung is 1 foot apart, and 6 rungs sit above the water. The tide rises 4 feet. How many rungs remain above water?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "6 rungs",
+            options = listOf("2 rungs", "6 rungs", "10 rungs", "4 rungs"),
+            clue = "Does a floating boat sink when the tide rises, or rise WITH the water?",
+            explanation = "The boat floats! As the tide rises 4 feet, the boat and its ladder rise 4 feet too—so 6 rungs stay above water!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_189",
+            number = 831,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Midnight Cabin Switch",
+            prompt = "Outside a sealed windowless room are 3 light switches (A, B, C). Inside is 1 bulb. You may flip switches as you wish, enter the room ONCE, and know which switch runs the bulb. How?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "Leave A on 5 min, turn A off, turn B on, then check heat!",
+            options = listOf(
+                "Flip all 3 and listen",
+                "Leave A on 5 min, turn A off, turn B on, then check heat!",
+                "Peek under the doorframe",
+                "Flip A & B together"
+            ),
+            clue = "Light bulbs produce BOTH light AND heat!",
+            explanation = "If the bulb is lit -> B! If off and WARM -> A! If off and COLD -> C!",
+            rewardCoins = 40,
+            iqGain = 10
+        ),
+        RiddleLevel(
+            id = "lvl_190",
+            number = 832,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Guardian of Riddles",
+            prompt = "I have the head of a human and the body of a lion, and I guarded ancient Egyptian sands with the hardest riddles. Who am I?",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "SPHINX",
+            decoyLetters = "EGYPTM",
+            clue = "Stands beside the Great Pyramids of Giza.",
+            explanation = "The SPHINX famously challenged travelers with the riddle of the ages!",
+            rewardCoins = 25,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_191",
+            number = 833,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Bridge at Midnight",
+            prompt = "Four hikers must cross a narrow bridge at night with 1 torch (max 2 cross at once). Times: 1, 2, 5, 10 min. Two crossing move at the slower pace. Minimum total minutes?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "17 minutes",
+            options = listOf("19 minutes", "17 minutes", "15 minutes", "21 minutes"),
+            clue = "Send 1 & 2 across first (2m), return 1 (1m), send 5 & 10 together (10m), return 2 (2m), send 1 & 2 (2m)!",
+            explanation = "Pairing the two slowest (5 & 10) together saves 5 minutes: 2 + 1 + 10 + 2 + 2 = 17 minutes!",
+            rewardCoins = 40,
+            iqGain = 10
+        ),
+        RiddleLevel(
+            id = "lvl_192",
+            number = 834,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Roman Numeral Trap",
+            prompt = "Tap the LARGEST true numeric value among these Roman and standard numbers!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "M",
+            interactiveMechanic = InteractiveMechanic.LARGEST_VALUE_TRAP,
+            interactiveOptions = listOf(
+                InteractiveOption("rm1", "99", fontSizeScale = 1.9f, isCorrectTarget = false),
+                InteractiveOption("rm2", "XL", fontSizeScale = 1.4f, isCorrectTarget = false),
+                InteractiveOption("rm3", "M", fontSizeScale = 0.8f, isCorrectTarget = true),
+                InteractiveOption("rm4", "D", fontSizeScale = 1.2f, isCorrectTarget = false)
+            ),
+            clue = "In Roman numerals, XL = 40, D = 500, and M = 1,000!",
+            explanation = "Tiny 'M' stands for 1,000—double 'D' (500) and far bigger than 99 or XL (40)!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_193",
+            number = 835,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "The Albatross Meal",
+            prompt = "A sailor enters a seaside cafe, orders albatross soup, takes one spoonful, and immediately realizes a shocking secret about his past shipwreck. Why?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "He realized what he ate on the island wasn't albatross",
+            options = listOf(
+                "The soup was too salty",
+                "He realized what he ate on the island wasn't albatross",
+                "He spotted his captain",
+                "The waiter knew his name"
+            ),
+            clue = "Why didn't the real albatross soup taste like what he ate during the shipwreck?",
+            explanation = "Back on the stranded island, someone told him he was eating albatross—tasting the real bird proved he'd been lied to!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_194",
+            number = 836,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Century Sequence",
+            prompt = "Tap these historical eras in chronological order from EARLIEST to LATEST!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.TRICKY,
+            answer = "BRONZE AGE -> ROME -> RENAISSANCE -> INDUSTRIAL -> DIGITAL",
+            interactiveMechanic = InteractiveMechanic.TAP_SEQUENCE,
+            interactiveOptions = listOf(
+                InteractiveOption("er4", "INDUSTRIAL", sortRank = 4),
+                InteractiveOption("er2", "ANCIENT ROME", sortRank = 2),
+                InteractiveOption("er5", "DIGITAL AGE", sortRank = 5),
+                InteractiveOption("er1", "BRONZE AGE", sortRank = 1),
+                InteractiveOption("er3", "RENAISSANCE", sortRank = 3)
+            ),
+            clue = "Think of metal tools before empires, rebirth before steam factories, and computers last.",
+            explanation = "Bronze Age -> Ancient Rome -> Renaissance -> Industrial Revolution -> Digital Age!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_195",
+            number = 837,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Truth Hidden Deep",
+            prompt = "IGNORE every fake claim! Tap the ONLY factually TRUE science card!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "Venus spins backwards",
+            interactiveMechanic = InteractiveMechanic.HIDDEN_WORD_TAP,
+            interactiveOptions = listOf(
+                InteractiveOption("sc1", "Bats are blind", visualTintHex = 0xFFEF4444, isCorrectTarget = false),
+                InteractiveOption("sc2", "Venus spins backwards", visualTintHex = 0xFF2563EB, isCorrectTarget = true),
+                InteractiveOption("sc3", "Goldfish have 3s memory", visualTintHex = 0xFF10B981, isCorrectTarget = false),
+                InteractiveOption("sc4", "Lightning never hits twice", isCorrectTarget = false)
+            ),
+            clue = "Bats can see, goldfish remember months, lightning hits tall towers often!",
+            explanation = "Venus rotates clockwise (retrograde)—opposite nearly every other planet in our solar system!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_196",
+            number = 838,
+            chapter = ChapterId.MASTER_GENIUS,
+            title = "Grandmaster Finale",
+            prompt = "I can be built from nothing, destroyed by a single doubt, earned slowly over years, and broken in an instant. What priceless 5-letter bond am I?",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.GENIUS,
+            answer = "TRUST",
+            decoyLetters = "BONDLF",
+            clue = "Friends and teams depend on it every day.",
+            explanation = "TRUST takes patience to build, can vanish with one betrayal, and binds every strong friendship!",
+            rewardCoins = 50,
+            iqGain = 12
+        )
+    )
+}

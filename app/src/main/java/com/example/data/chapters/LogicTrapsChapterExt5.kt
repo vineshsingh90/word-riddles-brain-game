@@ -1,0 +1,460 @@
+package com.example.data.chapters
+
+import com.example.model.ChapterId
+import com.example.model.Difficulty
+import com.example.model.InteractiveMechanic
+import com.example.model.InteractiveOption
+import com.example.model.PuzzleType
+import com.example.model.RiddleLevel
+
+object LogicTrapsChapterExt5 {
+    val levels: List<RiddleLevel> = listOf(
+        // ==========================================
+        // CHAPTER 3 EXTRA 5: LOGIC & MATH TRAPS (526 - 550)
+        // ==========================================
+        RiddleLevel(
+            id = "lvl_626",
+            number = 526,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Sawing Log Cuts",
+            prompt = "A lumberjack takes 4 minutes to make ONE straight cut slicing through a tree trunk. How long will it take him to slice a whole trunk into 4 equal logs?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "12 minutes",
+            options = listOf("16 minutes", "12 minutes", "8 minutes", "20 minutes"),
+            clue = "How many cuts turn 1 solid log into 4 pieces?",
+            explanation = "Making 4 pieces requires only 3 cuts (Cut 1, Cut 2, Cut 3)—so 3 x 4 = 12 minutes!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_627",
+            number = 527,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Digit Sum Clue",
+            prompt = "A secret 2-digit odd number sits between 20 and 40, its tens digit is twice its ones digit, and both digits add up to 9. Wait—what is the number?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "No such number — wait: 6 + 3 = 9 gives 63, while between 20 and 40: 2+1=3, 3+1.5!",
+            options = listOf(
+                "36",
+                "24",
+                "No such number — wait: 6 + 3 = 9 gives 63, while between 20 and 40: 2+1=3, 3+1.5!",
+                "27"
+            ),
+            clue = "Check every 2-digit number between 20 and 40 where tens = 2 x ones!",
+            explanation = "Only 21 has tens = 2 x ones between 20 and 40 (and 2+1=3, not 9)—logic checks catch impossible premises!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_628",
+            number = 528,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Smallest Prime Word",
+            prompt = "I am any whole number greater than 1 that has NO positive divisors other than 1 and itself! Spell my 5-letter math name!",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.EASY,
+            answer = "PRIME",
+            decoyLetters = "FACTON",
+            clue = "2, 3, 5, 7, 11, 13 are all examples.",
+            explanation = "A PRIME number cannot be factored into two smaller whole numbers greater than 1!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_629",
+            number = 529,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Double-Weight Brick",
+            prompt = "A masonry brick weighs exactly 1 kilogram PLUS half a brick of its own kind. What is the total weight of 1 full brick?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "2 kilograms",
+            options = listOf("1.5 kilograms", "2 kilograms", "3 kilograms", "2.5 kilograms"),
+            clue = "If 1 brick = 1 kg + 1/2 brick, then the OTHER half of the brick must equal 1 kg!",
+            explanation = "Half a brick weighs 1 kg, so a whole brick weighs 1 + 1 = 2 kilograms!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_630",
+            number = 530,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Angle Size Order",
+            prompt = "Tap these angle types in order from SMALLEST degree span to LARGEST degree span!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.EASY,
+            answer = "ACUTE -> RIGHT -> OBTUSE -> STRAIGHT -> REFLEX",
+            interactiveMechanic = InteractiveMechanic.TAP_SEQUENCE,
+            interactiveOptions = listOf(
+                InteractiveOption("l5_ang4", "STRAIGHT", sortRank = 4),
+                InteractiveOption("l5_ang2", "RIGHT", sortRank = 2),
+                InteractiveOption("l5_ang5", "REFLEX", fontSizeScale = 0.85f, sortRank = 5),
+                InteractiveOption("l5_ang1", "ACUTE", fontSizeScale = 1.3f, sortRank = 1),
+                InteractiveOption("l5_ang3", "OBTUSE", sortRank = 3)
+            ),
+            clue = "Right = 90°, Straight = 180°, Reflex > 180°!",
+            explanation = "Acute (<90°) < Right (90°) < Obtuse (90–180°) < Straight (180°) < Reflex (>180°)!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_631",
+            number = 531,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Counting Page 9s",
+            prompt = "When numbering every house cleanly from #1 through #100 on a long street, how many times will a painter brush the digit '9'?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "20 times",
+            options = listOf("10 times", "11 times", "19 times", "20 times"),
+            clue = "Don't forget both digits inside 99 AND 90–98!",
+            explanation = "Ten in the ones place (9,19,29,39,49,59,69,79,89,99) + ten in the tens place (90..99) = 20 nines!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_632",
+            number = 532,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Triangle Sum Outlier",
+            prompt = "Three of these 3-angle sets form valid flat triangles (summing to 180°). Tap the ONE impossible triangle!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "50°, 60°, 80°",
+            interactiveMechanic = InteractiveMechanic.ODD_ONE_OUT,
+            interactiveOptions = listOf(
+                InteractiveOption("l5_tr1", "60°, 60°, 60°", isCorrectTarget = false),
+                InteractiveOption("l5_tr2", "90°, 45°, 45°", isCorrectTarget = false),
+                InteractiveOption("l5_tr3", "50°, 60°, 80°", isCorrectTarget = true),
+                InteractiveOption("l5_tr4", "100°, 50°, 30°", isCorrectTarget = false)
+            ),
+            clue = "Add the three angles in each choice—valid triangles equal exactly 180°!",
+            explanation = "50 + 60 + 80 = 190°, which cannot close a flat Euclidean triangle!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_633",
+            number = 533,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Half-Way Into Forest",
+            prompt = "How far can a hiker walk INTO a circular forest that is 6 kilometers wide?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.EASY,
+            answer = "3 kilometers — after halfway, she is walking OUT!",
+            options = listOf(
+                "6 kilometers",
+                "3 kilometers — after halfway, she is walking OUT!",
+                "12 kilometers",
+                "1.5 kilometers"
+            ),
+            clue = "Once you reach the exact center of the woods, which way does every step go?",
+            explanation = "Up to the midpoint (3 km) you walk into the woods; every step past halfway takes you closer to the far edge!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_634",
+            number = 534,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Negative Number Trap",
+            prompt = "Careful with minus signs! Tap the GREATEST (highest) numeric value below!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "-3",
+            interactiveMechanic = InteractiveMechanic.LARGEST_VALUE_TRAP,
+            interactiveOptions = listOf(
+                InteractiveOption("l5_ng1", "-100", fontSizeScale = 1.45f, isCorrectTarget = false),
+                InteractiveOption("l5_ng2", "-25", fontSizeScale = 1.25f, isCorrectTarget = false),
+                InteractiveOption("l5_ng3", "-3", fontSizeScale = 0.8f, isCorrectTarget = true),
+                InteractiveOption("l5_ng4", "-14", fontSizeScale = 1.15f, isCorrectTarget = false)
+            ),
+            clue = "On a number line, numbers closer to zero on the left are GREATER!",
+            explanation = "-3 is higher on the number line (closer to 0) than -14, -25, or -100!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_635",
+            number = 535,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Three-Box Mislabel",
+            prompt = "Three closed boxes are labeled APPLES, ORANGES, and MIXED—and EVERY single label is guaranteed WRONG! You may pull just 1 fruit without peeking inside. Which box do you sample to deduce ALL three boxes?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "Pull 1 fruit from the box labeled MIXED",
+            options = listOf(
+                "Pull 1 fruit from APPLES",
+                "Pull 1 fruit from ORANGES",
+                "Pull 1 fruit from the box labeled MIXED",
+                "Impossible in just 1 pick"
+            ),
+            clue = "Since MIXED is wrong, that box MUST contain purely one kind of fruit!",
+            explanation = "If MIXED yields an apple, it's pure APPLES; ORANGES can't be Oranges or Apples so it's MIXED, and APPLES is ORANGES!",
+            rewardCoins = 35,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_636",
+            number = 536,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Double-Speed Return",
+            prompt = "You drive uphill 12 km at 20 km/h, then cruise straight back downhill 12 km at 60 km/h. What is your true average speed for the entire 24 km round trip?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "30 km/h",
+            options = listOf("40 km/h", "30 km/h", "35 km/h", "45 km/h"),
+            clue = "Divide total distance (24 km) by TOTAL time (uphill time + downhill time)!",
+            explanation = "Uphill takes 12/20 = 0.6 h; downhill takes 12/60 = 0.2 h. Total = 24 km ÷ 0.8 h = 30 km/h!",
+            rewardCoins = 35,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_637",
+            number = 537,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Three Tens Sum",
+            prompt = "Add fifteen plus fifteen, or multiply ten by three, or count April's days! Spell my 6-letter number name!",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.EASY,
+            answer = "THIRTY",
+            decoyLetters = "FORTN",
+            clue = "The number 30 written in English letters.",
+            explanation = "THIRTY equals 30—the exact day count of April, June, September, and November!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_638",
+            number = 538,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Missing Step Pattern",
+            prompt = "Spot the next logical number in this pattern: 2, 6, 12, 20, 30, ___?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "42",
+            options = listOf("36", "40", "42", "44"),
+            clue = "Check the gaps between terms: +4, +6, +8, +10, ...!",
+            explanation = "Adding +12 to 30 gives 42 (or 6 x 7 = 42)!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_639",
+            number = 539,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Unit Conversion Check",
+            prompt = "Three of these weights equal 1,000 grams each. Tap the ONE that does NOT!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "100 GRAMS x 5",
+            interactiveMechanic = InteractiveMechanic.ODD_ONE_OUT,
+            interactiveOptions = listOf(
+                InteractiveOption("l5_wt1", "1 KILOGRAM", isCorrectTarget = false),
+                InteractiveOption("l5_wt2", "2 x 500 GRAMS", isCorrectTarget = false),
+                InteractiveOption("l5_wt3", "100 GRAMS x 5", isCorrectTarget = true),
+                InteractiveOption("l5_wt4", "4 x 250 GRAMS", isCorrectTarget = false)
+            ),
+            clue = "Multiply 100 by 5!",
+            explanation = "100 x 5 = 500 grams, whereas all three others equal 1,000 grams!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_640",
+            number = 540,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Candle Burn Race",
+            prompt = "Two identical wax candles stand lit on a table at 8:00 PM. One candle burns completely in 4 hours, the other in 5 hours. Wait—actually 10 candles are lit, a breeze blows 3 out, and you extinguish 2 more. Left undisturbed overnight, how many wax stubs remain in the morning?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "Only 5 candles (the 5 blown out/extinguished — the other 5 melted away!)",
+            options = listOf(
+                "All 10 whole candles",
+                "Only 5 candles (the 5 blown out/extinguished — the other 5 melted away!)",
+                "3 candles",
+                "Zero candles"
+            ),
+            clue = "What happens to a lit candle left burning all night long?",
+            explanation = "The 5 lit candles melt completely away overnight, leaving only the 5 unlit candles (3 blown out + 2 extinguished)!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_641",
+            number = 541,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Clock Face Right Angles",
+            prompt = "Looking straight at an analog clock showing 3:00 sharp, what is the smaller angle between its hour hand and minute hand?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.EASY,
+            answer = "90 degrees",
+            options = listOf("60 degrees", "90 degrees", "120 degrees", "180 degrees"),
+            clue = "12 o'clock straight up, 3 o'clock straight right—one quarter of 360°!",
+            explanation = "At 3:00 sharp, the hands form a crisp quarter-circle right angle of 90 degrees!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_642",
+            number = 542,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Prefix Power Order",
+            prompt = "Tap these metric size prefixes from SMALLEST to LARGEST!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "MILLI -> CENTI -> KILO -> MEGA -> GIGA",
+            interactiveMechanic = InteractiveMechanic.TAP_SEQUENCE,
+            interactiveOptions = listOf(
+                InteractiveOption("l5_px4", "MEGA", sortRank = 4),
+                InteractiveOption("l5_px2", "CENTI", sortRank = 2),
+                InteractiveOption("l5_px5", "GIGA", fontSizeScale = 0.85f, sortRank = 5),
+                InteractiveOption("l5_px1", "MILLI", fontSizeScale = 1.3f, sortRank = 1),
+                InteractiveOption("l5_px3", "KILO", sortRank = 3)
+            ),
+            clue = "1/1000 < 1/100 < 1,000 < 1,000,000 < 1,000,000,000!",
+            explanation = "Milli < Centi < Kilo < Mega < Giga!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_643",
+            number = 543,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Half-Century Number",
+            prompt = "I am five tens, two quarters of a dollar in cents, and half of a full century! Spell my 5-letter number name!",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.EASY,
+            answer = "FIFTY",
+            decoyLetters = "SIXTN",
+            clue = "50 written out in letters.",
+            explanation = "FIFTY equals 50—halfway to 100!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_644",
+            number = 544,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Missing Dollar Twist",
+            prompt = "Three diners split a $25 bill by paying $10 each ($30). The waiter returns $3 ($1 each) and keeps a $2 tip. Each paid $9 ($27 total) + $2 tip = $29... wait—where did the 'missing' dollar go?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "Nowhere — you should SUBTRACT the $2 tip ($27 - $2 = $25), not add it!",
+            options = listOf(
+                "The cashier pocketed $1",
+                "Rounding error in tax",
+                "Nowhere — you should SUBTRACT the $2 tip ($27 - $2 = $25), not add it!",
+                "It went into the $3 refund"
+            ),
+            clue = "The $27 paid ALREADY includes both the $25 meal AND the $2 tip!",
+            explanation = "$27 paid = $25 kitchen + $2 tip (and + $3 refund = $30). Adding $2 onto $27 counts the tip twice!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_645",
+            number = 545,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Percentage Reverse Trap",
+            prompt = "A jacket originally priced at $100 drops 20% for a weekend sale, then rises 20% the next Monday. What is Monday's price?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "$96",
+            options = listOf("$100", "$96", "$104", "$92"),
+            clue = "20% of $80 is smaller than 20% of $100!",
+            explanation = "$100 - 20% = $80. Then +20% of $80 (+$16) brings the tag to $96!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_646",
+            number = 546,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Speed Math Value Check",
+            prompt = "Ignore deceptive text size! Tap the expression with the LARGEST numeric answer!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.EASY,
+            answer = "6 x 7",
+            interactiveMechanic = InteractiveMechanic.LARGEST_VALUE_TRAP,
+            interactiveOptions = listOf(
+                InteractiveOption("l5_vl1", "9 + 9 + 9", fontSizeScale = 1.45f, isCorrectTarget = false),
+                InteractiveOption("l5_vl2", "80 ÷ 2", fontSizeScale = 1.25f, isCorrectTarget = false),
+                InteractiveOption("l5_vl3", "6 x 7", fontSizeScale = 0.8f, isCorrectTarget = true),
+                InteractiveOption("l5_vl4", "50 - 11", fontSizeScale = 1.15f, isCorrectTarget = false)
+            ),
+            clue = "Evaluate all four: 27, 40, 42, and 39!",
+            explanation = "6 x 7 = 42, beating 40, 39, and 27!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_647",
+            number = 547,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Calendar Leap Check",
+            prompt = "Three of these years were real Leap Years (with Feb 29). Tap the ONE century year that was NOT a leap year!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.GENIUS,
+            answer = "1900",
+            interactiveMechanic = InteractiveMechanic.ODD_ONE_OUT,
+            interactiveOptions = listOf(
+                InteractiveOption("l5_yr1", "1996", isCorrectTarget = false),
+                InteractiveOption("l5_yr2", "2000", isCorrectTarget = false),
+                InteractiveOption("l5_yr3", "1900", isCorrectTarget = true),
+                InteractiveOption("l5_yr4", "2024", isCorrectTarget = false)
+            ),
+            clue = "Century years (ending in 00) skip Leap Day unless divisible by 400!",
+            explanation = "1900 is divisible by 100 but NOT 400, so 1900 had no Feb 29 (while 2000 ÷ 400 = 5, so 2000 did)!",
+            rewardCoins = 35,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_648",
+            number = 548,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Two Trains & A Fly",
+            prompt = "Two trains start 100 km apart and rush straight toward each other at 50 km/h each. A fast bird flies nonstop back and forth between their noses at 80 km/h until they meet. Total distance the bird flies?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "80 km",
+            options = listOf("50 km", "80 km", "100 km", "160 km"),
+            clue = "Forget summing infinite zigzags—just ask HOW LONG the trains take to meet!",
+            explanation = "Combined closing speed is 50 + 50 = 100 km/h, so they meet in 1 hour—in 1 hour at 80 km/h, the bird flies 80 km!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_649",
+            number = 549,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Four-Quarter Dollar Count",
+            prompt = "Two tens make me, four nickels times two make me, and a score equals me! Spell my 6-letter number name!",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.EASY,
+            answer = "TWENTY",
+            decoyLetters = "FORT",
+            clue = "The number 20 spelled in letters.",
+            explanation = "TWENTY equals 20—one classic score!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_650",
+            number = 550,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Exact Minute Hands",
+            prompt = "Starting at 12:00 noon and ending just before 12:00 midnight (11 hours 59 minutes), how many times do a clock's hour and minute hands overlap completely?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "11 times",
+            options = listOf("12 times", "11 times", "10 times", "22 times"),
+            clue = "After 12:00, the next overlap is ~1:05, ~2:11 ... skipping 11 o'clock right until 12:00!",
+            explanation = "Clock hands meet once every 12/11 hours (~65.45 min)—so in 12 hours excluding the closing noon/midnight tick, they meet 11 times!",
+            rewardCoins = 35,
+            iqGain = 8
+        )
+    )
+}

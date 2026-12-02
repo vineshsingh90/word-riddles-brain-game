@@ -1,0 +1,145 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Stores a player's Word Riddles progress, coin wallet, IQ score, daily streak, and preferences.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the player."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Player display name."
+        },
+        "coins": {
+          "type": "integer",
+          "description": "Current hint coin balance."
+        },
+        "iqScore": {
+          "type": "integer",
+          "description": "Player brain IQ rating based on solved riddles."
+        },
+        "streakCount": {
+          "type": "integer",
+          "description": "Current daily challenge streak count."
+        },
+        "lastDailyDate": {
+          "type": "string",
+          "description": "Date string yyyy-MM-dd of the last completed daily challenge, or empty."
+        },
+        "solvedCount": {
+          "type": "integer",
+          "description": "Total unique riddles solved."
+        },
+        "hintsUsed": {
+          "type": "integer",
+          "description": "Total hints spent across all riddles."
+        },
+        "hapticsEnabled": {
+          "type": "boolean",
+          "description": "Whether tactile haptic feedback is enabled."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of profile creation (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last update (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "coins",
+        "iqScore",
+        "streakCount",
+        "lastDailyDate",
+        "solvedCount",
+        "hintsUsed",
+        "hapticsEnabled",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SolvedLevelRecord": {
+      "title": "SolvedLevelRecord",
+      "description": "Records completion details for a specific riddle or daily challenge level solved by a user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the player."
+        },
+        "levelId": {
+          "type": "string",
+          "description": "Unique identifier of the solved level or daily challenge."
+        },
+        "levelTitle": {
+          "type": "string",
+          "description": "Human-readable title of the level."
+        },
+        "category": {
+          "type": "string",
+          "description": "Chapter or category name."
+        },
+        "attempts": {
+          "type": "integer",
+          "description": "Number of answer attempts before solving."
+        },
+        "hintsUsed": {
+          "type": "integer",
+          "description": "Number of hints used on this level."
+        },
+        "coinsEarned": {
+          "type": "integer",
+          "description": "Coins rewarded upon completion."
+        },
+        "solvedWithSkip": {
+          "type": "boolean",
+          "description": "Whether the player used the skip/solve-for-me powerup."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when solved (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last update (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "levelId",
+        "levelTitle",
+        "category",
+        "attempts",
+        "hintsUsed",
+        "coinsEarned",
+        "solvedWithSkip",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Per-user game profile, coins, IQ score, and streak state."
+    },
+    "/users/{userId}/solvedLevels/{levelId}": {
+      "schema": {
+        "$ref": "#/entities/SolvedLevelRecord"
+      },
+      "description": "Per-user subcollection of solved riddle levels and daily challenges."
+    }
+  }
+}

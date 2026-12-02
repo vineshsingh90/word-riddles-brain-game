@@ -1,0 +1,353 @@
+package com.example.data.chapters
+
+import com.example.model.ChapterId
+import com.example.model.Difficulty
+import com.example.model.InteractiveMechanic
+import com.example.model.InteractiveOption
+import com.example.model.PuzzleType
+import com.example.model.RiddleLevel
+
+object LogicTrapsChapterExt {
+    val levels: List<RiddleLevel> = listOf(
+        // ==========================================
+        // CHAPTER 3 EXTRA: LOGIC & MATH TRAPS (441 - 460)
+        // ==========================================
+        RiddleLevel(
+            id = "lvl_237",
+            number = 441,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Blizzard Herd",
+            prompt = "A ranch owner has 15 cows in the pasture. A sudden blizzard sweeps through and all but 8 freeze or wander off. How many cows remain?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.EASY,
+            answer = "8 cows",
+            options = listOf("7 cows", "8 cows", "15 cows", "23 cows"),
+            clue = "'All but 8' tells you directly how many stayed!",
+            explanation = "Don't subtract 8 from 15—'all but 8' means 8 cows survived right there!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_238",
+            number = 442,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "The 5,000 Mental Trap",
+            prompt = "Do this strictly in your head: Take 1,000 and add 40. Add another 1,000. Add 30. Add 1,000 more. Add 20. Add 1,000 more. Add 10. What is the exact sum?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "4,100",
+            options = listOf("5,000", "4,100", "4,090", "4,200"),
+            clue = "40 + 30 + 20 + 10 = 100, NOT 1,000!",
+            explanation = "Four 1,000s = 4,000, plus (40+30+20+10 = 100) = 4,100! Most brains accidentally jump from 4,090 to 5,000.",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_239",
+            number = 443,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Nothing Matters",
+            prompt = "I change nothing when added, erase every giant number when multiplied, and crash calculators if you divide by me. Spell my 4-letter name!",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.EASY,
+            answer = "ZERO",
+            decoyLetters = "NONEAX",
+            clue = "Looks like an empty oval digit.",
+            explanation = "ZERO leaves sums unchanged, turns any product to 0, and makes division undefined!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_240",
+            number = 444,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Palindrome Clock",
+            prompt = "A 12-hour digital clock currently reads 12:21 (the same forward and backward). How many minutes until the very NEXT palindromic clock reading?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "40 minutes (1:01)",
+            options = listOf("70 minutes (1:31)", "40 minutes (1:01)", "11 minutes (12:32)", "60 minutes (1:21)"),
+            clue = "Once 12:59 rolls over to 1:00, check 1:01!",
+            explanation = "From 12:21 to 1:00 is 39 minutes, plus 1 more minute reaches 1:01 (reads 101 both ways) = 40 minutes!",
+            rewardCoins = 35,
+            iqGain = 9
+        ),
+        RiddleLevel(
+            id = "lvl_241",
+            number = 445,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Two-Jug Measure",
+            prompt = "You only have an unmarked 5-liter bucket, an unmarked 3-liter bucket, and a running tap. Can you measure out EXACTLY 4 liters of water?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "Yes — fill 5L, pour into 3L, save 2L, repeat!",
+            options = listOf(
+                "No — only 2L and 8L are possible",
+                "Yes — fill 5L, pour into 3L, save 2L, repeat!",
+                "Only by guessing halfway",
+                "Yes — fill 3L twice"
+            ),
+            clue = "Pour 5L -> 3L to leave 2L behind. Empty 3L, put the 2L inside 3L, then fill 5L and top off the 3L!",
+            explanation = "Top off 3L (which already holds 2L) using 1L from the full 5L bucket—leaving exactly 4L in the big bucket!",
+            rewardCoins = 30,
+            iqGain = 8
+        ),
+        RiddleLevel(
+            id = "lvl_242",
+            number = 446,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Roman Numeral Ladder",
+            prompt = "Tap these Roman numerals in order from SMALLEST to LARGEST!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "IV -> IX -> XL -> XC -> D",
+            interactiveMechanic = InteractiveMechanic.TAP_SEQUENCE,
+            interactiveOptions = listOf(
+                InteractiveOption("rn4", "XC", sortRank = 4),
+                InteractiveOption("rn2", "IX", sortRank = 2),
+                InteractiveOption("rn5", "D", sortRank = 5),
+                InteractiveOption("rn1", "IV", sortRank = 1),
+                InteractiveOption("rn3", "XL", sortRank = 3)
+            ),
+            clue = "IV=4, IX=9, XL=40, XC=90, D=500.",
+            explanation = "4 (IV) < 9 (IX) < 40 (XL) < 90 (XC) < 500 (D)!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_243",
+            number = 447,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Sum Equals Product",
+            prompt = "Which three positive whole numbers give the EXACT SAME answer whether you add them together OR multiply them together?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "1, 2, and 3",
+            options = listOf("1, 1, and 2", "1, 2, and 3", "2, 2, and 2", "1, 3, and 4"),
+            clue = "Test each set: A + B + C == A x B x C.",
+            explanation = "1 + 2 + 3 = 6, AND 1 x 2 x 3 = 6!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_244",
+            number = 448,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Power vs Giant Zero",
+            prompt = "Tap the LARGEST true numeric expression — don't fall for big-font multipliers!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.TRICKY,
+            answer = "3^4",
+            interactiveMechanic = InteractiveMechanic.LARGEST_VALUE_TRAP,
+            interactiveOptions = listOf(
+                InteractiveOption("pw1", "999 x 0", fontSizeScale = 1.85f, isCorrectTarget = false),
+                InteractiveOption("pw2", "12 + 12", fontSizeScale = 1.4f, isCorrectTarget = false),
+                InteractiveOption("pw3", "3^4", fontSizeScale = 0.85f, isCorrectTarget = true),
+                InteractiveOption("pw4", "5 x 10", fontSizeScale = 1.2f, isCorrectTarget = false)
+            ),
+            clue = "3^4 means 3 x 3 x 3 x 3!",
+            explanation = "3^4 = 81, beating 50 (5x10), 24 (12+12), and 0 (999x0)!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_245",
+            number = 449,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Duck Lineup",
+            prompt = "A row of ducks waddles to the pond: two ducks swim in front of a duck, two ducks swim behind a duck, and one duck swims right in the middle. Minimum total ducks?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.MEDIUM,
+            answer = "3 ducks",
+            options = listOf("5 ducks", "4 ducks", "3 ducks", "6 ducks"),
+            clue = "Count overlapping descriptions in a 3-duck line!",
+            explanation = "With 3 ducks in a row (A, B, C): A & B are in front of C; B & C are behind A; and B is in the middle!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_246",
+            number = 450,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Sound of Victory",
+            prompt = "I am a three-letter odd number whose name sounds identical to winning first place in a tournament! Spell me!",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.EASY,
+            answer = "ONE",
+            decoyLetters = "WINTSX",
+            clue = "Homophone of 'won'!",
+            explanation = "ONE (1) sounds just like 'won'!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_247",
+            number = 451,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Half-Brick Balance",
+            prompt = "If a solid red brick balances at 1 kilogram PLUS half a brick, how much does ONE whole brick weigh?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "2 kilograms",
+            options = listOf("1.5 kilograms", "2 kilograms", "1 kilogram", "3 kilograms"),
+            clue = "Think: half the brick + the other half (1 kg) = full brick!",
+            explanation = "If 1 whole brick = 1 kg + 1/2 brick, then the remaining 1/2 brick must weigh 1 kg—so 1 whole brick = 2 kg!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_248",
+            number = 452,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Not a Perfect Square",
+            prompt = "Three of these numbers are perfect squares (N x N). Tap the ONE that is NOT!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.MEDIUM,
+            answer = "48",
+            interactiveMechanic = InteractiveMechanic.ODD_ONE_OUT,
+            interactiveOptions = listOf(
+                InteractiveOption("sq1", "16", isCorrectTarget = false),
+                InteractiveOption("sq2", "25", isCorrectTarget = false),
+                InteractiveOption("sq3", "36", isCorrectTarget = false),
+                InteractiveOption("sq4", "48", isCorrectTarget = true)
+            ),
+            clue = "Check 4x4, 5x5, 6x6, and 7x7!",
+            explanation = "16 (4²), 25 (5²), and 36 (6²) are perfect squares—49 is 7², so 48 doesn't belong!",
+            rewardCoins = 25,
+            iqGain = 6
+        ),
+        RiddleLevel(
+            id = "lvl_249",
+            number = 453,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Three Straight Cuts",
+            prompt = "You slice a round pie using 3 straight full-diameter knife cuts that all cross the exact center. How many equal slices do you end up with?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.EASY,
+            answer = "6 slices",
+            options = listOf("3 slices", "4 slices", "6 slices", "8 slices"),
+            clue = "Each straight cut across the full diameter adds 2 slices!",
+            explanation = "1 cut = 2 halves, 2 cuts = 4 quarters, 3 full cuts through the center = 6 slices!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_250",
+            number = 454,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "The Bike Flip Profit",
+            prompt = "A collector buys a vintage bike for $60, sells it for $70, buys it back for $80, and sells it again for $90. What is his total net profit?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.TRICKY,
+            answer = "$20",
+            options = listOf("$10", "$20", "$30", "$0"),
+            clue = "Add total cash spent vs total cash received!",
+            explanation = "Cash out: $60 + $80 = $140. Cash in: $70 + $90 = $160. Net profit = $20!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_251",
+            number = 455,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Percent & Decimal Race",
+            prompt = "Tap these values in order from SMALLEST to LARGEST!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.TRICKY,
+            answer = "5% -> 1/8 -> 0.25 -> 1/2 -> 75%",
+            interactiveMechanic = InteractiveMechanic.TAP_SEQUENCE,
+            interactiveOptions = listOf(
+                InteractiveOption("pd4", "1/2", sortRank = 4),
+                InteractiveOption("pd2", "1/8", sortRank = 2),
+                InteractiveOption("pd5", "75%", sortRank = 5),
+                InteractiveOption("pd1", "5%", sortRank = 1),
+                InteractiveOption("pd3", "0.25", sortRank = 3)
+            ),
+            clue = "Convert all to percentages: 5%, 12.5%, 25%, 50%, 75%!",
+            explanation = "0.05 (5%) < 0.125 (1/8) < 0.25 < 0.50 (1/2) < 0.75 (75%)!",
+            rewardCoins = 30,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_252",
+            number = 456,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Order of Operations",
+            prompt = "What is 2 + 2 / 2?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.EASY,
+            answer = "3",
+            options = listOf("2", "3", "4", "1"),
+            clue = "Divide BEFORE you add!",
+            explanation = "2 / 2 = 1 first, then 2 + 1 = 3!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_253",
+            number = 457,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Season Count",
+            prompt = "I am a 4-letter number equal to half of eight, and the exact number of seasons in a year. Spell me!",
+            type = PuzzleType.WORD_RIDDLE,
+            difficulty = Difficulty.EASY,
+            answer = "FOUR",
+            decoyLetters = "FIVELN",
+            clue = "Spring, summer, autumn, winter.",
+            explanation = "FOUR (4) is half of 8 and matches the 4 seasons—plus FOUR happens to have 4 letters!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_254",
+            number = 458,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Butcher Shop Riddle",
+            prompt = "Marcus is 6 feet tall, works 8 hours a day at the neighborhood butcher shop, and wears size 10 boots. What does he weigh?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.EASY,
+            answer = "Meat",
+            options = listOf("180 pounds", "195 pounds", "Meat", "Impossible to tell"),
+            clue = "Wait—what is his *job* at the butcher shop?",
+            explanation = "As a butcher, he weighs meat on the counter scale!",
+            rewardCoins = 20,
+            iqGain = 5
+        ),
+        RiddleLevel(
+            id = "lvl_255",
+            number = 459,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "True Inequality Hunt",
+            prompt = "Don't tap the flashy false claims! Tap the ONLY mathematically TRUE statement!",
+            type = PuzzleType.BRAIN_INTERACTIVE,
+            difficulty = Difficulty.TRICKY,
+            answer = "-5 < -2",
+            interactiveMechanic = InteractiveMechanic.HIDDEN_WORD_TAP,
+            interactiveOptions = listOf(
+                InteractiveOption("iq1", "9 < 4", visualTintHex = 0xFFEF4444, isCorrectTarget = false),
+                InteractiveOption("iq2", "0 > 1", visualTintHex = 0xFFF59E0B, isCorrectTarget = false),
+                InteractiveOption("iq3", "-5 < -2", visualTintHex = 0xFF2563EB, isCorrectTarget = true),
+                InteractiveOption("iq4", "10 == 100", isCorrectTarget = false)
+            ),
+            clue = "On a number line, -5 sits farther left (colder/smaller) than -2!",
+            explanation = "-5 is less than -2 (-5 < -2)!",
+            rewardCoins = 25,
+            iqGain = 7
+        ),
+        RiddleLevel(
+            id = "lvl_256",
+            number = 460,
+            chapter = ChapterId.LOGIC_TRAPS,
+            title = "Train & Bee Distance",
+            prompt = "Two trains are 200 miles apart on the same track, heading straight toward each other at 50 mph each. A fast bee flies back and forth between them at 75 mph until they meet. Total miles the bee flies?",
+            type = PuzzleType.TRICKY_QUIZ,
+            difficulty = Difficulty.GENIUS,
+            answer = "150 miles",
+            options = listOf("75 miles", "100 miles", "150 miles", "200 miles"),
+            clue = "Skip summing infinite zigzags—just compute HOW LONG until the trains meet!",
+            explanation = "Closing speed = 50 + 50 = 100 mph, so 200 miles takes 2 hours. In 2 hours at 75 mph, the bee flies 150 miles!",
+            rewardCoins = 35,
+            iqGain = 9
+        )
+    )
+}
